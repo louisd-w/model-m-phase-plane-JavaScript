@@ -1,1 +1,3 @@
-Download link: https://downgit.github.io/#/home?url=https://github.com/louisd-w/metals_microbes_model_m/tree/main
+Web Link: https://louisdw.xyz/microbes
+
+Download Link: https://downgit.github.io/#/home?url=https://github.com/louisd-w/model-m-phase-plane-JavaScript/tree/main
